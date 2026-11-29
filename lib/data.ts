@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-11-28 08:15:27
+// Auto-generated news data at 2026-11-29 07:48:50
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年11月28日',
-  update_time: '2026-11-28 08:15:27',
+  date: '2026年11月29日',
+  update_time: '2026-11-29 07:48:50',
   banner: [
       {
             "id": "ai-001",
@@ -107,7 +107,18 @@ const newsData: NewsData = {
             "source": "BBC News",
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1ac8/live/f4dc2df0-eafa-11f1-83de-2b6b9d423090.jpg",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8250/live/ce59c850-eb44-11f1-867f-2ba50c8646d5.jpg",
+            "category": "ai"
+      },
+      {
+            "id": "ai-80034e",
+            "tag": "AI人工智能",
+            "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+            "content": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
             "category": "ai"
       },
       {
@@ -118,18 +129,7 @@ const newsData: NewsData = {
             "source": "BBC News",
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/98a4/live/a2c48d10-e97d-11f1-99a1-253766e7ad8b.jpg",
-            "category": "ai"
-      },
-      {
-            "id": "ai-3d12eb",
-            "tag": "AI人工智能",
-            "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-            "content": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8c0e/live/0c8a5940-e7e0-11f1-99a1-253766e7ad8b.jpg",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4da6/live/634898f0-ea88-11f1-99b6-a35a62fa4264.jpg",
             "category": "ai"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-d60d3b",
+            "id": "wor-8f0cac",
             "tag": "国际要闻",
-            "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-            "content": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
+            "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+            "content": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bb1/live/dd63ff10-ea99-11f1-a094-5fdc692f3e33.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
             "category": "world"
       },
       {
-            "id": "wor-d71c54",
+            "id": "wor-6a246d",
             "tag": "国际要闻",
-            "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-            "content": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
+            "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+            "content": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3aaf/live/e29d41d0-ead0-11f1-b97f-cdd549897b30.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
             "category": "world"
       },
       {
-            "id": "wor-1ac44d",
+            "id": "wor-535029",
             "tag": "国际要闻",
-            "title": "Eight killed in Peruvian military helicopter crash",
-            "content": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
+            "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+            "content": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/faea/live/b54be270-eadc-11f1-81da-2ff518b71d00.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
             "category": "world"
       }
 ],
