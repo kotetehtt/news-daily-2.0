@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-11-30 08:49:40
+// Auto-generated news data at 2026-12-01 16:24:36
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年11月30日',
-  update_time: '2026-11-30 08:49:40',
+  date: '2026年12月01日',
+  update_time: '2026-12-01 16:24:36',
   banner: [
       {
             "id": "ai-001",
@@ -100,36 +100,36 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-7778d8",
+            "id": "ai-6125e6",
             "tag": "AI人工智能",
-            "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-            "content": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+            "title": "Canada warns some public websites may go offline after AI cyber threats",
+            "content": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-3346c7",
+            "id": "ai-deb86a",
             "tag": "AI人工智能",
-            "title": "Pensions and benefits services still down after 'cyber incident'",
-            "content": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+            "title": "How Nvidia became a money-making machine worth trillions",
+            "content": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8250/live/ce59c850-eb44-11f1-867f-2ba50c8646d5.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png",
             "category": "ai"
       },
       {
-            "id": "ai-80034e",
+            "id": "ai-1702b1",
             "tag": "AI人工智能",
-            "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-            "content": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+            "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+            "content": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fdf8/live/2064c550-ed8e-11f1-99b6-a35a62fa4264.jpg",
             "category": "ai"
       }
 ],
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-d756b5",
+            "id": "b2b-f25724",
             "tag": "B2B营销",
-            "title": "Chancellor to advise households to fix energy prices ahead of January increase",
-            "content": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+            "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+            "content": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-0dd9d4",
+            "id": "b2b-7f9660",
             "tag": "B2B营销",
-            "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-            "content": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+            "title": "Ford to end car production in Germany after more than 100 years",
+            "content": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fa40/live/110a85f0-ed8d-11f1-97fd-45a1fb62e199.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-4ff4d5",
+            "id": "b2b-8d2346",
             "tag": "B2B营销",
-            "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
-            "content": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+            "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+            "content": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0fb1/live/85706b60-ec1d-11f1-b11d-3991e70125bb.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8e83/live/06286bc0-ed8d-11f1-97fd-45a1fb62e199.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-2e8328",
+            "id": "b2b-4b6a5b",
             "tag": "B2B营销",
-            "title": "What's a tax code? And why you should check yours",
-            "content": "Millions of people will receive their tax code digitally rather than through the post from February.",
+            "title": "How Nvidia became a money-making machine worth trillions",
+            "content": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a274/live/2ad6c660-ea5e-11f1-89b9-f318b11567ea.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-0e7a95",
+            "id": "wor-b4683e",
             "tag": "国际要闻",
-            "title": "Spain's far right eyeing role in power for first time in 51 years",
-            "content": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+            "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+            "content": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8ef7/live/e898f4a0-ec90-11f1-99a1-253766e7ad8b.png",
+            "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg",
             "category": "world"
       },
       {
-            "id": "wor-4b055b",
+            "id": "wor-20f5a5",
             "tag": "国际要闻",
-            "title": "Kim Jong Un to visit China, says state media",
-            "content": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+            "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+            "content": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cmn907005893o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png",
+            "category": "world"
+      },
+      {
+            "id": "wor-e8c792",
+            "tag": "国际要闻",
+            "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+            "content": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
             "source": "BBC News",
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
-            "category": "world"
-      },
-      {
-            "id": "wor-e23ae1",
-            "tag": "国际要闻",
-            "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-            "content": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2025/live/80463340-ec27-11f1-99a1-253766e7ad8b.jpg",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c27d/live/aaed6370-ed8a-11f1-97fd-45a1fb62e199.jpg",
             "category": "world"
       }
 ],
