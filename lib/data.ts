@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-01 16:24:36
+// Auto-generated news data at 2026-12-02 21:51:09
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月01日',
-  update_time: '2026-12-01 16:24:36',
+  date: '2026年12月02日',
+  update_time: '2026-12-02 21:51:09',
   banner: [
       {
             "id": "ai-001",
@@ -103,7 +103,7 @@ const newsData: NewsData = {
             "id": "ai-6125e6",
             "tag": "AI人工智能",
             "title": "Canada warns some public websites may go offline after AI cyber threats",
-            "content": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+            "content": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
             "source": "BBC News",
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o",
@@ -111,25 +111,25 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-deb86a",
+            "id": "ai-d4e615",
             "tag": "AI人工智能",
-            "title": "How Nvidia became a money-making machine worth trillions",
-            "content": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+            "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+            "content": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png",
+            "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-1702b1",
+            "id": "ai-415ae6",
             "tag": "AI人工智能",
-            "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-            "content": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+            "title": "Universal Credit back online six days after cyber attack hit DWP",
+            "content": "Millions of people lost access to online services following the cyber attack.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fdf8/live/2064c550-ed8e-11f1-99b6-a35a62fa4264.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1be0/live/10be76d0-ee53-11f1-99a1-253766e7ad8b.jpg",
             "category": "ai"
       }
 ],
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-f25724",
+            "id": "b2b-7a1ebb",
             "tag": "B2B营销",
-            "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-            "content": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
+            "title": "Decision on Rosebank oil field likely to be pushed into next year",
+            "content": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/60a5/live/584f1ed0-cfb0-11f1-9012-0172b9f73a72.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-7f9660",
+            "id": "b2b-53adc0",
             "tag": "B2B营销",
-            "title": "Ford to end car production in Germany after more than 100 years",
-            "content": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
+            "title": "Open second bank account in case of cyber shutdown, Britons told",
+            "content": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fa40/live/110a85f0-ed8d-11f1-97fd-45a1fb62e199.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4563/live/6eaec1a0-ee35-11f1-a094-5fdc692f3e33.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-8d2346",
+            "id": "b2b-316ee6",
             "tag": "B2B营销",
-            "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-            "content": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+            "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+            "content": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8e83/live/06286bc0-ed8d-11f1-97fd-45a1fb62e199.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cq98x906k86go",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2190/live/e4b733c0-ee97-11f1-84ef-d165e8353ef2.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-4b6a5b",
+            "id": "b2b-569345",
             "tag": "B2B营销",
-            "title": "How Nvidia became a money-making machine worth trillions",
-            "content": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+            "title": "Where will Warren Buffett's billions go?",
+            "content": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png",
+            "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/18c9/live/73300530-ee4f-11f1-b874-cd6f22e3a956.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-b4683e",
+            "id": "wor-abb208",
             "tag": "国际要闻",
-            "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-            "content": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
+            "title": "Rubio warns Ukraine war risks spreading into other countries",
+            "content": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
             "category": "world"
       },
       {
-            "id": "wor-20f5a5",
+            "id": "wor-f92a8e",
             "tag": "国际要闻",
-            "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-            "content": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+            "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+            "content": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmn907005893o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png",
+            "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
             "category": "world"
       },
       {
-            "id": "wor-e8c792",
+            "id": "wor-79a2f9",
             "tag": "国际要闻",
-            "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-            "content": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+            "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+            "content": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c27d/live/aaed6370-ed8a-11f1-97fd-45a1fb62e199.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ff63/live/46050140-ee55-11f1-b874-cd6f22e3a956.jpg",
             "category": "world"
       }
 ],
