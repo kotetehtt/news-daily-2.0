@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-04 01:19:23
+// Auto-generated news data at 2026-12-05 08:12:58
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月04日',
-  update_time: '2026-12-04 01:19:23',
+  date: '2026年12月05日',
+  update_time: '2026-12-05 08:12:58',
   banner: [
       {
             "id": "ai-001",
@@ -100,25 +100,25 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-3d3875",
+            "id": "ai-710fc7",
             "tag": "AI人工智能",
-            "title": "Why people see totally different social media comments",
-            "content": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+            "title": "Meet the face behind a viral AI chatbot",
+            "content": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg",
+            "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/41c1/live/5e5bbc70-f07b-11f1-a094-5fdc692f3e33.png",
             "category": "ai"
       },
       {
-            "id": "ai-832ab3",
+            "id": "ai-6e3302",
             "tag": "AI人工智能",
-            "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-            "content": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+            "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+            "content": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
             "category": "ai"
       },
       {
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-63cf9e",
+            "id": "b2b-2c4631",
             "tag": "B2B营销",
-            "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-            "content": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+            "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+            "content": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-a97c7f",
+            "id": "b2b-b62187",
             "tag": "B2B营销",
-            "title": "The biggest revelations of Jensen Huang's week in Washington",
-            "content": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+            "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+            "content": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-22ae81",
+            "id": "b2b-621bae",
             "tag": "B2B营销",
-            "title": "Three pairs of scissors? How to win at Secret Santa gifting",
-            "content": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+            "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+            "content": "Economists had expected the economy to add 90,000 in the month.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d0d4/live/b9a386b0-eda3-11f1-99a1-253766e7ad8b.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-d34ce7",
+            "id": "b2b-f5d0aa",
             "tag": "B2B营销",
-            "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-            "content": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+            "title": "Wall Street to launch all-night share trading",
+            "content": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-abd0bc",
+            "id": "wor-aaf6ea",
             "tag": "国际要闻",
-            "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-            "content": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+            "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+            "content": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
             "category": "world"
       },
       {
-            "id": "wor-1064b2",
+            "id": "wor-15c0bc",
             "tag": "国际要闻",
-            "title": "Carney abandons 2030 climate target as his major projects bill advances",
-            "content": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+            "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+            "content": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg",
             "category": "world"
       },
       {
-            "id": "wor-286e35",
+            "id": "wor-85a760",
             "tag": "国际要闻",
-            "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-            "content": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+            "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+            "content": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
             "category": "world"
       }
 ],
