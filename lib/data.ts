@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-05 08:12:58
+// Auto-generated news data at 2026-12-06 07:58:14
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月05日',
-  update_time: '2026-12-05 08:12:58',
+  date: '2026年12月06日',
+  update_time: '2026-12-06 07:58:14',
   banner: [
       {
             "id": "ai-001",
@@ -100,14 +100,25 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-710fc7",
+            "id": "ai-4576fa",
             "tag": "AI人工智能",
-            "title": "Meet the face behind a viral AI chatbot",
-            "content": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
+            "title": "Hits, misses and hidden gems - the games that made 2026",
+            "content": "These are the games that caught our attention, and what they told us about the wider video game industry.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/41c1/live/5e5bbc70-f07b-11f1-a094-5fdc692f3e33.png",
+            "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
+            "category": "ai"
+      },
+      {
+            "id": "ai-479aef",
+            "tag": "AI人工智能",
+            "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+            "content": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
             "category": "ai"
       },
       {
@@ -119,17 +130,6 @@ const newsData: NewsData = {
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
-            "category": "ai"
-      },
-      {
-            "id": "ai-baf59d",
-            "tag": "AI人工智能",
-            "title": "The biggest revelations of Jensen Huang's week in Washington",
-            "content": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
             "category": "ai"
       }
 ],
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-2c4631",
+            "id": "b2b-f7166d",
             "tag": "B2B营销",
-            "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-            "content": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+            "title": "Do you need a back-up bank account? Why millions of people already have one",
+            "content": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/23c0/live/a4fd8d00-efe7-11f1-a094-5fdc692f3e33.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-b62187",
+            "id": "b2b-a874da",
             "tag": "B2B营销",
-            "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-            "content": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+            "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+            "content": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-621bae",
+            "id": "b2b-1b1653",
             "tag": "B2B营销",
-            "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-            "content": "Economists had expected the economy to add 90,000 in the month.",
+            "title": "Two British men freed after 18 years in Dubai prison",
+            "content": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f4b4/live/0d8910c0-f145-11f1-98c5-29cf540188c8.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-f5d0aa",
+            "id": "b2b-b9a724",
             "tag": "B2B营销",
-            "title": "Wall Street to launch all-night share trading",
-            "content": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+            "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+            "content": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-aaf6ea",
+            "id": "wor-0927dd",
             "tag": "国际要闻",
-            "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-            "content": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+            "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+            "content": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
             "category": "world"
       },
       {
-            "id": "wor-15c0bc",
+            "id": "wor-32b885",
             "tag": "国际要闻",
-            "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-            "content": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+            "title": "US military executes Fort Hood attacker by firing squad",
+            "content": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
             "category": "world"
       },
       {
-            "id": "wor-85a760",
+            "id": "wor-7b1b01",
             "tag": "国际要闻",
-            "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-            "content": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+            "title": "Surfer dies in shark attack in eastern Australia",
+            "content": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
             "category": "world"
       }
 ],
