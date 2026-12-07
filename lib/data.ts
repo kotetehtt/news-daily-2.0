@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-06 07:58:14
+// Auto-generated news data at 2026-12-07 08:45:09
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月06日',
-  update_time: '2026-12-06 07:58:14',
+  date: '2026年12月07日',
+  update_time: '2026-12-07 08:45:09',
   banner: [
       {
             "id": "ai-001",
@@ -100,6 +100,17 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
+            "id": "ai-6555a1",
+            "tag": "AI人工智能",
+            "title": "India wants to be a chip powerhouse. What's standing in its way?",
+            "content": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
+            "category": "ai"
+      },
+      {
             "id": "ai-4576fa",
             "tag": "AI人工智能",
             "title": "Hits, misses and hidden gems - the games that made 2026",
@@ -119,17 +130,6 @@ const newsData: NewsData = {
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
-            "category": "ai"
-      },
-      {
-            "id": "ai-6e3302",
-            "tag": "AI人工智能",
-            "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-            "content": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
             "category": "ai"
       }
 ],
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-f7166d",
+            "id": "b2b-75a780",
             "tag": "B2B营销",
-            "title": "Do you need a back-up bank account? Why millions of people already have one",
-            "content": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+            "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+            "content": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/23c0/live/a4fd8d00-efe7-11f1-a094-5fdc692f3e33.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
             "category": "b2b"
       },
       {
-            "id": "b2b-a874da",
+            "id": "b2b-d09224",
             "tag": "B2B营销",
-            "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-            "content": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+            "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+            "content": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-1b1653",
+            "id": "b2b-142b12",
             "tag": "B2B营销",
-            "title": "Two British men freed after 18 years in Dubai prison",
-            "content": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
+            "title": "Spending too much already this month? Here are 3 ways to stop",
+            "content": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f4b4/live/0d8910c0-f145-11f1-98c5-29cf540188c8.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c044/live/59b54cc0-ee34-11f1-9d3a-1beaa81e5006.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-b9a724",
+            "id": "b2b-3b9269",
             "tag": "B2B营销",
-            "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-            "content": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+            "title": "India wants to be a chip powerhouse. What's standing in its way?",
+            "content": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-0927dd",
+            "id": "wor-8bdb61",
             "tag": "国际要闻",
-            "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
-            "content": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
+            "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+            "content": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
             "category": "world"
       },
       {
-            "id": "wor-32b885",
+            "id": "wor-517e19",
             "tag": "国际要闻",
-            "title": "US military executes Fort Hood attacker by firing squad",
-            "content": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+            "title": "Zelensky warns UK that Russia 'hates you'",
+            "content": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ac89/live/a600a3c0-f219-11f1-99b6-a35a62fa4264.jpg",
             "category": "world"
       },
       {
-            "id": "wor-7b1b01",
+            "id": "wor-c3ed7f",
             "tag": "国际要闻",
-            "title": "Surfer dies in shark attack in eastern Australia",
-            "content": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+            "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+            "content": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
             "category": "world"
       }
 ],
