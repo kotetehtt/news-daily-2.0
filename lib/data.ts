@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-07 08:45:09
+// Auto-generated news data at 2026-12-08 11:07:09
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月07日',
-  update_time: '2026-12-07 08:45:09',
+  date: '2026年12月08日',
+  update_time: '2026-12-08 11:07:09',
   banner: [
       {
             "id": "ai-001",
@@ -100,36 +100,36 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-6555a1",
+            "id": "ai-feafbb",
             "tag": "AI人工智能",
-            "title": "India wants to be a chip powerhouse. What's standing in its way?",
-            "content": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+            "title": "Nvidia agreed to 'non-public' deal with China, top lawyer tells Congress",
+            "content": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-4576fa",
+            "id": "ai-c8334a",
             "tag": "AI人工智能",
-            "title": "Hits, misses and hidden gems - the games that made 2026",
-            "content": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+            "title": "Seven key questions about the UK's social media ban for under-16s",
+            "content": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a5d6/live/3be4a290-f249-11f1-9dd6-fbf6818d6ef3.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-479aef",
+            "id": "ai-319936",
             "tag": "AI人工智能",
-            "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-            "content": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+            "title": "Retail giant Woolworths websites down after new suspected cyber-attack",
+            "content": "The incident comes days after the Australian firm said a database with the information of 14m customers was breached.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
             "category": "ai"
       }
 ],
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-75a780",
+            "id": "b2b-a75491",
             "tag": "B2B营销",
-            "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-            "content": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+            "title": "Nvidia agreed to 'non-public' deal with China, top lawyer tells Congress",
+            "content": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
+            "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-d09224",
+            "id": "b2b-df007d",
             "tag": "B2B营销",
-            "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-            "content": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+            "title": "Social media to be banned for under-16s from May",
+            "content": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-142b12",
+            "id": "b2b-ba5289",
             "tag": "B2B营销",
-            "title": "Spending too much already this month? Here are 3 ways to stop",
-            "content": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+            "title": "Retail giant Woolworths websites down after new suspected cyber-attack",
+            "content": "The incident comes days after the Australian firm said a database with the information of 14m customers was breached.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c044/live/59b54cc0-ee34-11f1-9d3a-1beaa81e5006.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-3b9269",
+            "id": "b2b-d33d23",
             "tag": "B2B营销",
-            "title": "India wants to be a chip powerhouse. What's standing in its way?",
-            "content": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+            "title": "More than 10,000 homes built on flood-risk land this year",
+            "content": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b067/live/d2fd7650-f214-11f1-aa37-a9310bdd8731.png",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-8bdb61",
+            "id": "wor-30c178",
             "tag": "国际要闻",
-            "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-            "content": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+            "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+            "content": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg",
             "category": "world"
       },
       {
-            "id": "wor-517e19",
+            "id": "wor-f0141c",
             "tag": "国际要闻",
-            "title": "Zelensky warns UK that Russia 'hates you'",
-            "content": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+            "title": "Two years after Assad, optimism gives way to realism in Syria",
+            "content": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ac89/live/a600a3c0-f219-11f1-99b6-a35a62fa4264.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/eb68/live/a2a83470-f2de-11f1-a094-5fdc692f3e33.jpg",
             "category": "world"
       },
       {
-            "id": "wor-c3ed7f",
+            "id": "wor-6c5f71",
             "tag": "国际要闻",
-            "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-            "content": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+            "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+            "content": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
             "category": "world"
       }
 ],
