@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-10 14:42:30
+// Auto-generated news data at 2026-12-11 15:33:03
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月10日',
-  update_time: '2026-12-10 14:42:30',
+  date: '2026年12月11日',
+  update_time: '2026-12-11 15:33:03',
   banner: [
       {
             "id": "ai-001",
@@ -100,36 +100,36 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-f3453e",
+            "id": "ai-458e7b",
             "tag": "AI人工智能",
-            "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-            "content": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+            "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+            "content": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f3a9/live/b75a9070-f49b-11f1-9cf6-916ee17e48f6.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-5e5341",
+            "id": "ai-873d52",
             "tag": "AI人工智能",
-            "title": "ChatGPT spots man is having stroke in chat about tech support",
-            "content": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+            "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+            "content": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/42b9/live/4c941d10-f48c-11f1-8195-9b194497d3ab.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-bd51dd",
+            "id": "ai-55c24a",
             "tag": "AI人工智能",
-            "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-            "content": "The airport is now warning passengers to be on alert for scam calls or emails.",
+            "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+            "content": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3e63/live/2f511dc0-f48c-11f1-82ed-d7a9ea026b70.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
             "category": "ai"
       }
 ],
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-afea06",
+            "id": "b2b-8f28c9",
             "tag": "B2B营销",
-            "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-            "content": "Huang's conduct has led to several investigations into Nvidia's operations.",
+            "title": "UK economy stalls in October but overall growth robust",
+            "content": "The economy failed to grow in October, which was weaker than analysts had expected.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-0f0f84",
+            "id": "b2b-c19881",
             "tag": "B2B营销",
-            "title": "Royal Mail six-day delivery duty may need to change, regulator says",
-            "content": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation.",
+            "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+            "content": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d20/live/762d4380-f48d-11f1-95e4-7551c3b45a6e.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/082c/live/c0151830-f576-11f1-a177-cdd300155b36.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-f894ea",
+            "id": "b2b-87e5e3",
             "tag": "B2B营销",
-            "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-            "content": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+            "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+            "content": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-7e45cb",
+            "id": "b2b-9b5fec",
             "tag": "B2B营销",
-            "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-            "content": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+            "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+            "content": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f3a9/live/b75a9070-f49b-11f1-9cf6-916ee17e48f6.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-6ba03a",
+            "id": "wor-1d5aa7",
             "tag": "国际要闻",
-            "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-            "content": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+            "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+            "content": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/41b4/live/59d8fbd0-f54f-11f1-a3b0-edb0cfb0b68a.jpg",
             "category": "world"
       },
       {
-            "id": "wor-c09ff1",
+            "id": "wor-229ae5",
             "tag": "国际要闻",
-            "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-            "content": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+            "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+            "content": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d538/live/f47af690-f47b-11f1-a84a-317f12e8f123.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg",
             "category": "world"
       },
       {
-            "id": "wor-e8da6c",
+            "id": "wor-f0d465",
             "tag": "国际要闻",
-            "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-            "content": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+            "title": "Eritreans flee to the mountains as military call-up intensifies",
+            "content": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4cb7/live/12b4aec0-f478-11f1-a177-cdd300155b36.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d004/live/4f6cacb0-f535-11f1-a11e-7d1d67700488.png",
             "category": "world"
       }
 ],
