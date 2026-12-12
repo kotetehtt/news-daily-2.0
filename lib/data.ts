@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-11 15:33:03
+// Auto-generated news data at 2026-12-12 14:58:43
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月11日',
-  update_time: '2026-12-11 15:33:03',
+  date: '2026年12月12日',
+  update_time: '2026-12-12 14:58:43',
   banner: [
       {
             "id": "ai-001",
@@ -100,14 +100,25 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-458e7b",
+            "id": "ai-d15ecc",
             "tag": "AI人工智能",
-            "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-            "content": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+            "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+            "content": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+            "category": "ai"
+      },
+      {
+            "id": "ai-6130b1",
+            "tag": "AI人工智能",
+            "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+            "content": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
             "category": "ai"
       },
       {
@@ -118,18 +129,7 @@ const newsData: NewsData = {
             "source": "BBC News",
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg",
-            "category": "ai"
-      },
-      {
-            "id": "ai-55c24a",
-            "tag": "AI人工智能",
-            "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-            "content": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
             "category": "ai"
       }
 ],
@@ -216,6 +216,28 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
+            "id": "b2b-f9d378",
+            "tag": "B2B营销",
+            "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+            "content": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+            "category": "b2b"
+      },
+      {
+            "id": "b2b-a7e16c",
+            "tag": "B2B营销",
+            "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+            "content": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
+            "category": "b2b"
+      },
+      {
             "id": "b2b-8f28c9",
             "tag": "B2B营销",
             "title": "UK economy stalls in October but overall growth robust",
@@ -235,28 +257,6 @@ const newsData: NewsData = {
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/082c/live/c0151830-f576-11f1-a177-cdd300155b36.jpg",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-87e5e3",
-            "tag": "B2B营销",
-            "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-            "content": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-9b5fec",
-            "tag": "B2B营销",
-            "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-            "content": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-1d5aa7",
+            "id": "wor-d9a188",
             "tag": "国际要闻",
-            "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-            "content": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
+            "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+            "content": "A number of people are dead and hundreds injured, local officials say.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/41b4/live/59d8fbd0-f54f-11f1-a3b0-edb0cfb0b68a.jpg",
+            "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg",
             "category": "world"
       },
       {
-            "id": "wor-229ae5",
+            "id": "wor-ce161b",
             "tag": "国际要闻",
-            "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-            "content": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+            "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+            "content": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
             "category": "world"
       },
       {
-            "id": "wor-f0d465",
+            "id": "wor-f312a7",
             "tag": "国际要闻",
-            "title": "Eritreans flee to the mountains as military call-up intensifies",
-            "content": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+            "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+            "content": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d004/live/4f6cacb0-f535-11f1-a11e-7d1d67700488.png",
+            "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
             "category": "world"
       }
 ],
