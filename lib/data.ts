@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-12 14:58:43
+// Auto-generated news data at 2026-12-13 13:43:24
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月12日',
-  update_time: '2026-12-12 14:58:43',
+  date: '2026年12月13日',
+  update_time: '2026-12-13 13:43:24',
   banner: [
       {
             "id": "ai-001",
@@ -216,6 +216,39 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
+            "id": "b2b-edfb4e",
+            "tag": "B2B营销",
+            "title": "Palace warning over Andrew bankers' North Korea links",
+            "content": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg",
+            "category": "b2b"
+      },
+      {
+            "id": "b2b-9988d7",
+            "tag": "B2B营销",
+            "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+            "content": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg",
+            "category": "b2b"
+      },
+      {
+            "id": "b2b-6090cc",
+            "tag": "B2B营销",
+            "title": "How to keep your parcels safe from thieves ahead of Christmas",
+            "content": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a510/live/4295cdc0-f53d-11f1-9603-853cf5de6bc0.jpg",
+            "category": "b2b"
+      },
+      {
             "id": "b2b-f9d378",
             "tag": "B2B营销",
             "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
@@ -224,39 +257,6 @@ const newsData: NewsData = {
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-a7e16c",
-            "tag": "B2B营销",
-            "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-            "content": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-8f28c9",
-            "tag": "B2B营销",
-            "title": "UK economy stalls in October but overall growth robust",
-            "content": "The economy failed to grow in October, which was weaker than analysts had expected.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-c19881",
-            "tag": "B2B营销",
-            "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-            "content": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/082c/live/c0151830-f576-11f1-a177-cdd300155b36.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-d9a188",
+            "id": "wor-01496f",
             "tag": "国际要闻",
-            "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-            "content": "A number of people are dead and hundreds injured, local officials say.",
+            "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+            "content": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg",
+            "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg",
             "category": "world"
       },
       {
-            "id": "wor-ce161b",
+            "id": "wor-af0b58",
             "tag": "国际要闻",
-            "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-            "content": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+            "title": "What we know about the deadly Serbia factory blast",
+            "content": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4be6/live/8d606cd0-f6e0-11f1-8195-9b194497d3ab.jpg",
             "category": "world"
       },
       {
-            "id": "wor-f312a7",
+            "id": "wor-1b851a",
             "tag": "国际要闻",
-            "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-            "content": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+            "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+            "content": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg",
             "category": "world"
       }
 ],
