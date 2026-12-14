@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-13 13:43:24
+// Auto-generated news data at 2026-12-14 14:41:19
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月13日',
-  update_time: '2026-12-13 13:43:24',
+  date: '2026年12月14日',
+  update_time: '2026-12-14 14:41:19',
   banner: [
       {
             "id": "ai-001",
@@ -100,36 +100,36 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-d15ecc",
+            "id": "ai-9bab07",
             "tag": "AI人工智能",
-            "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-            "content": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+            "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+            "content": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+            "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-6130b1",
+            "id": "ai-840ae8",
             "tag": "AI人工智能",
-            "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-            "content": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+            "title": "Anthropic boss says 'we don't know how' AI models work",
+            "content": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-873d52",
+            "id": "ai-9ca24a",
             "tag": "AI人工智能",
-            "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-            "content": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+            "title": "Should India's bank customers be worried about their money?",
+            "content": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
             "category": "ai"
       }
 ],
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-edfb4e",
+            "id": "b2b-a781b8",
             "tag": "B2B营销",
-            "title": "Palace warning over Andrew bankers' North Korea links",
-            "content": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+            "title": "AJ Bell latest firm hit by suspected cyber attack",
+            "content": "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/de3a/live/095beb40-f7bb-11f1-be2c-e9bf5c9acdce.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-9988d7",
+            "id": "b2b-fc7cb6",
             "tag": "B2B营销",
-            "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-            "content": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+            "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+            "content": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-6090cc",
+            "id": "b2b-4720b1",
             "tag": "B2B营销",
-            "title": "How to keep your parcels safe from thieves ahead of Christmas",
-            "content": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+            "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+            "content": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a510/live/4295cdc0-f53d-11f1-9603-853cf5de6bc0.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-f9d378",
+            "id": "b2b-b917e8",
             "tag": "B2B营销",
-            "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-            "content": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+            "title": "Anthropic boss says 'we don't know how' AI models work",
+            "content": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+            "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-01496f",
+            "id": "wor-9b3785",
             "tag": "国际要闻",
-            "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-            "content": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+            "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+            "content": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
             "category": "world"
       },
       {
-            "id": "wor-af0b58",
+            "id": "wor-d177c8",
             "tag": "国际要闻",
-            "title": "What we know about the deadly Serbia factory blast",
-            "content": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
+            "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+            "content": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4be6/live/8d606cd0-f6e0-11f1-8195-9b194497d3ab.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c46c/live/7ddf72e0-f7a0-11f1-a11e-7d1d67700488.jpg",
             "category": "world"
       },
       {
-            "id": "wor-1b851a",
+            "id": "wor-4b90a0",
             "tag": "国际要闻",
-            "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-            "content": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+            "title": "Burnham says he will call out Putin if he joins G20 via video",
+            "content": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cbb5/live/9b315030-f7a9-11f1-8195-9b194497d3ab.jpg",
             "category": "world"
       }
 ],
