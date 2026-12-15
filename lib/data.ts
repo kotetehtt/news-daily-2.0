@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-14 14:41:19
+// Auto-generated news data at 2026-12-15 19:44:22
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月14日',
-  update_time: '2026-12-14 14:41:19',
+  date: '2026年12月15日',
+  update_time: '2026-12-15 19:44:22',
   banner: [
       {
             "id": "ai-001",
@@ -100,36 +100,36 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-9bab07",
+            "id": "ai-e9470e",
             "tag": "AI人工智能",
-            "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-            "content": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+            "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+            "content": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-840ae8",
+            "id": "ai-828652",
             "tag": "AI人工智能",
-            "title": "Anthropic boss says 'we don't know how' AI models work",
-            "content": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+            "title": "Tesla's self-driving system approved for whole of EU",
+            "content": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-9ca24a",
+            "id": "ai-510240",
             "tag": "AI人工智能",
-            "title": "Should India's bank customers be worried about their money?",
-            "content": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+            "title": "Dangerous AI incident could be weeks away, warns PM",
+            "content": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg",
             "category": "ai"
       }
 ],
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-a781b8",
+            "id": "b2b-7b65d2",
             "tag": "B2B营销",
-            "title": "AJ Bell latest firm hit by suspected cyber attack",
-            "content": "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
+            "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+            "content": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/de3a/live/095beb40-f7bb-11f1-be2c-e9bf5c9acdce.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d34d/live/0fdb5ba0-f88c-11f1-8c6e-a14b8e065084.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-fc7cb6",
+            "id": "b2b-86ca3d",
             "tag": "B2B营销",
-            "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-            "content": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+            "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+            "content": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0cae/live/6bd2b9d0-f8b4-11f1-a177-cdd300155b36.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-4720b1",
+            "id": "b2b-217da7",
             "tag": "B2B营销",
-            "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-            "content": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+            "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+            "content": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e5d0/live/07b2a940-f7d5-11f1-b390-bfacab8ed0b3.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-b917e8",
+            "id": "b2b-c8529b",
             "tag": "B2B营销",
-            "title": "Anthropic boss says 'we don't know how' AI models work",
-            "content": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+            "title": "Tesla's self-driving system approved for whole of EU",
+            "content": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-9b3785",
+            "id": "wor-cea211",
             "tag": "国际要闻",
-            "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-            "content": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+            "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+            "content": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
             "category": "world"
       },
       {
-            "id": "wor-d177c8",
+            "id": "wor-30b7db",
             "tag": "国际要闻",
-            "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-            "content": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+            "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+            "content": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c46c/live/7ddf72e0-f7a0-11f1-a11e-7d1d67700488.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
             "category": "world"
       },
       {
-            "id": "wor-4b90a0",
+            "id": "wor-b3775d",
             "tag": "国际要闻",
-            "title": "Burnham says he will call out Putin if he joins G20 via video",
-            "content": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+            "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+            "content": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cbb5/live/9b315030-f7a9-11f1-8195-9b194497d3ab.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg",
             "category": "world"
       }
 ],
