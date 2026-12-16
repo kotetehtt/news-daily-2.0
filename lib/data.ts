@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-15 19:44:22
+// Auto-generated news data at 2026-12-16 11:51:30
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月15日',
-  update_time: '2026-12-15 19:44:22',
+  date: '2026年12月16日',
+  update_time: '2026-12-16 11:51:30',
   banner: [
       {
             "id": "ai-001",
@@ -100,36 +100,36 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-e9470e",
+            "id": "ai-80d811",
             "tag": "AI人工智能",
-            "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-            "content": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+            "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+            "content": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-828652",
+            "id": "ai-aed35f",
             "tag": "AI人工智能",
-            "title": "Tesla's self-driving system approved for whole of EU",
-            "content": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+            "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+            "content": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-510240",
+            "id": "ai-a8e746",
             "tag": "AI人工智能",
-            "title": "Dangerous AI incident could be weeks away, warns PM",
-            "content": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+            "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+            "content": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
             "category": "ai"
       }
 ],
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-7b65d2",
+            "id": "b2b-6bc698",
             "tag": "B2B营销",
-            "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-            "content": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+            "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
+            "content": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d34d/live/0fdb5ba0-f88c-11f1-8c6e-a14b8e065084.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-86ca3d",
+            "id": "b2b-a37e9c",
             "tag": "B2B营销",
-            "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-            "content": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+            "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+            "content": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0cae/live/6bd2b9d0-f8b4-11f1-a177-cdd300155b36.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-217da7",
+            "id": "b2b-7ae9c4",
             "tag": "B2B营销",
-            "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-            "content": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
+            "title": "Government to propose £150 fee on all households to fund BBC",
+            "content": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e5d0/live/07b2a940-f7d5-11f1-b390-bfacab8ed0b3.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-c8529b",
+            "id": "b2b-6dd871",
             "tag": "B2B营销",
-            "title": "Tesla's self-driving system approved for whole of EU",
-            "content": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+            "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+            "content": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
             "category": "b2b"
       }
 ],
@@ -295,14 +295,25 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-cea211",
+            "id": "wor-f830a9",
             "tag": "国际要闻",
-            "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-            "content": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+            "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+            "content": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
+            "category": "world"
+      },
+      {
+            "id": "wor-4781c4",
+            "tag": "国际要闻",
+            "title": "G20 exposes rifts between Trump and allies on Russia",
+            "content": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg",
             "category": "world"
       },
       {
@@ -314,17 +325,6 @@ const newsData: NewsData = {
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
-            "category": "world"
-      },
-      {
-            "id": "wor-b3775d",
-            "tag": "国际要闻",
-            "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-            "content": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg",
             "category": "world"
       }
 ],
