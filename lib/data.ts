@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-16 11:51:30
+// Auto-generated news data at 2026-12-17 06:20:51
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月16日',
-  update_time: '2026-12-16 11:51:30',
+  date: '2026年12月17日',
+  update_time: '2026-12-17 06:20:51',
   banner: [
       {
             "id": "ai-001",
@@ -100,36 +100,36 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-80d811",
+            "id": "ai-8d4234",
             "tag": "AI人工智能",
-            "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-            "content": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+            "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+            "content": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
-            "category": "ai"
-      },
-      {
-            "id": "ai-aed35f",
-            "tag": "AI人工智能",
-            "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-            "content": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
             "category": "ai"
       },
       {
             "id": "ai-a8e746",
             "tag": "AI人工智能",
             "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-            "content": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+            "content": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
             "source": "BBC News",
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+            "category": "ai"
+      },
+      {
+            "id": "ai-1e5977",
+            "tag": "AI人工智能",
+            "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+            "content": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
             "category": "ai"
       }
 ],
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-6bc698",
+            "id": "b2b-17607f",
             "tag": "B2B营销",
-            "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
-            "content": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+            "title": "Interest rate vote on knife-edge ahead of decision",
+            "content": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/48d9/live/09b95f80-f966-11f1-aa4a-73337801dd7a.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-a37e9c",
+            "id": "b2b-f294a2",
             "tag": "B2B营销",
-            "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-            "content": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+            "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+            "content": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/088e/live/22f01170-f97e-11f1-be5f-ddde268a644a.png",
             "category": "b2b"
       },
       {
-            "id": "b2b-7ae9c4",
+            "id": "b2b-8c01e2",
             "tag": "B2B营销",
-            "title": "Government to propose £150 fee on all households to fund BBC",
-            "content": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
+            "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+            "content": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-6dd871",
+            "id": "b2b-2de15a",
             "tag": "B2B营销",
-            "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-            "content": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+            "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+            "content": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-f830a9",
+            "id": "wor-2b4f49",
             "tag": "国际要闻",
-            "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-            "content": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+            "title": "Trump vetoes Epstein files bill minutes before deadline",
+            "content": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
             "category": "world"
       },
       {
-            "id": "wor-4781c4",
+            "id": "wor-f599e5",
             "tag": "国际要闻",
-            "title": "G20 exposes rifts between Trump and allies on Russia",
-            "content": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+            "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+            "content": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
             "category": "world"
       },
       {
-            "id": "wor-30b7db",
+            "id": "wor-be87c3",
             "tag": "国际要闻",
-            "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-            "content": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+            "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+            "content": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
             "category": "world"
       }
 ],
