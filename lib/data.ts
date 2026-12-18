@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-17 06:20:51
+// Auto-generated news data at 2026-12-18 05:44:28
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月17日',
-  update_time: '2026-12-17 06:20:51',
+  date: '2026年12月18日',
+  update_time: '2026-12-18 05:44:28',
   banner: [
       {
             "id": "ai-001",
@@ -100,36 +100,36 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-8d4234",
+            "id": "ai-f4920a",
             "tag": "AI人工智能",
-            "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-            "content": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+            "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+            "content": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-a8e746",
+            "id": "ai-f59e85",
             "tag": "AI人工智能",
-            "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-            "content": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+            "title": "Crypto thefts soar past $9bn to new high, researchers say",
+            "content": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-1e5977",
+            "id": "ai-c158a8",
             "tag": "AI人工智能",
-            "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-            "content": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+            "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+            "content": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
             "category": "ai"
       }
 ],
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-17607f",
+            "id": "b2b-a5d4f7",
             "tag": "B2B营销",
-            "title": "Interest rate vote on knife-edge ahead of decision",
-            "content": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+            "title": "Why some cyclists run red lights - and what could stop them",
+            "content": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/48d9/live/09b95f80-f966-11f1-aa4a-73337801dd7a.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9e86/live/80c0f6b0-fa0b-11f1-83aa-1be806eb3ef7.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-f294a2",
+            "id": "b2b-e79dc8",
             "tag": "B2B营销",
-            "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
-            "content": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+            "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+            "content": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/088e/live/22f01170-f97e-11f1-be5f-ddde268a644a.png",
+            "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-8c01e2",
+            "id": "b2b-ec2385",
             "tag": "B2B营销",
-            "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-            "content": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+            "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+            "content": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-2de15a",
+            "id": "b2b-3f84e5",
             "tag": "B2B营销",
-            "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-            "content": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+            "title": "Crypto thefts soar past $9bn to new high, researchers say",
+            "content": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-2b4f49",
+            "id": "wor-63e8a0",
             "tag": "国际要闻",
-            "title": "Trump vetoes Epstein files bill minutes before deadline",
-            "content": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+            "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+            "content": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
             "category": "world"
       },
       {
-            "id": "wor-f599e5",
+            "id": "wor-849d61",
             "tag": "国际要闻",
-            "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-            "content": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+            "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+            "content": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg",
             "category": "world"
       },
       {
-            "id": "wor-be87c3",
+            "id": "wor-669656",
             "tag": "国际要闻",
-            "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-            "content": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+            "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+            "content": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
             "category": "world"
       }
 ],
