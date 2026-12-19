@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-18 05:44:28
+// Auto-generated news data at 2026-12-19 05:34:42
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月18日',
-  update_time: '2026-12-18 05:44:28',
+  date: '2026年12月19日',
+  update_time: '2026-12-19 05:34:42',
   banner: [
       {
             "id": "ai-001",
@@ -100,36 +100,36 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-f4920a",
+            "id": "ai-d24a34",
             "tag": "AI人工智能",
-            "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-            "content": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+            "title": "007 will return - James Bond game sequel revealed to be in the works",
+            "content": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-f59e85",
+            "id": "ai-beb99f",
             "tag": "AI人工智能",
-            "title": "Crypto thefts soar past $9bn to new high, researchers say",
-            "content": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
-            "category": "ai"
-      },
-      {
-            "id": "ai-c158a8",
-            "tag": "AI人工智能",
-            "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+            "title": "We have never seen this many cyber-attacks. This is why they're happening",
             "content": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
             "source": "BBC News",
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+            "category": "ai"
+      },
+      {
+            "id": "ai-80ca6a",
+            "tag": "AI人工智能",
+            "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+            "content": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
             "category": "ai"
       }
 ],
@@ -216,6 +216,28 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
+            "id": "b2b-175cbd",
+            "tag": "B2B营销",
+            "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+            "content": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+            "category": "b2b"
+      },
+      {
+            "id": "b2b-12f306",
+            "tag": "B2B营销",
+            "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+            "content": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
+            "category": "b2b"
+      },
+      {
             "id": "b2b-a5d4f7",
             "tag": "B2B营销",
             "title": "Why some cyclists run red lights - and what could stop them",
@@ -227,36 +249,14 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-e79dc8",
+            "id": "b2b-551643",
             "tag": "B2B营销",
-            "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-            "content": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+            "title": "We have never seen this many cyber-attacks. This is why they're happening",
+            "content": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-ec2385",
-            "tag": "B2B营销",
-            "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-            "content": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-3f84e5",
-            "tag": "B2B营销",
-            "title": "Crypto thefts soar past $9bn to new high, researchers say",
-            "content": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-63e8a0",
+            "id": "wor-6b72d8",
             "tag": "国际要闻",
-            "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-            "content": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+            "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+            "content": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
             "category": "world"
       },
       {
-            "id": "wor-849d61",
+            "id": "wor-fd2c99",
             "tag": "国际要闻",
-            "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-            "content": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+            "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+            "content": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
             "category": "world"
       },
       {
-            "id": "wor-669656",
+            "id": "wor-8f2639",
             "tag": "国际要闻",
-            "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-            "content": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+            "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+            "content": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
             "category": "world"
       }
 ],
