@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-19 05:34:42
+// Auto-generated news data at 2026-12-20 05:29:21
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月19日',
-  update_time: '2026-12-19 05:34:42',
+  date: '2026年12月20日',
+  update_time: '2026-12-20 05:29:21',
   banner: [
       {
             "id": "ai-001",
@@ -100,6 +100,28 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
+            "id": "ai-69b93b",
+            "tag": "AI人工智能",
+            "title": "I asked an AI bot to make my phone calls. Here's what happened",
+            "content": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+            "category": "ai"
+      },
+      {
+            "id": "ai-84f96a",
+            "tag": "AI人工智能",
+            "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+            "content": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+            "category": "ai"
+      },
+      {
             "id": "ai-d24a34",
             "tag": "AI人工智能",
             "title": "007 will return - James Bond game sequel revealed to be in the works",
@@ -108,28 +130,6 @@ const newsData: NewsData = {
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
-            "category": "ai"
-      },
-      {
-            "id": "ai-beb99f",
-            "tag": "AI人工智能",
-            "title": "We have never seen this many cyber-attacks. This is why they're happening",
-            "content": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-            "category": "ai"
-      },
-      {
-            "id": "ai-80ca6a",
-            "tag": "AI人工智能",
-            "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-            "content": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
             "category": "ai"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-6b72d8",
+            "id": "wor-6d5b86",
             "tag": "国际要闻",
-            "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-            "content": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+            "title": "Police officers injured as Israel anti-government protests turn violent",
+            "content": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg",
             "category": "world"
       },
       {
-            "id": "wor-fd2c99",
+            "id": "wor-b252f7",
             "tag": "国际要闻",
-            "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-            "content": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+            "title": "Serbia seeks international help to investigate factory explosion",
+            "content": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
             "category": "world"
       },
       {
-            "id": "wor-8f2639",
+            "id": "wor-910603",
             "tag": "国际要闻",
-            "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-            "content": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+            "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+            "content": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
             "category": "world"
       }
 ],
