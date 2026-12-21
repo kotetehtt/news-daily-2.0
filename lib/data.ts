@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-20 05:29:21
+// Auto-generated news data at 2026-12-21 06:00:58
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月20日',
-  update_time: '2026-12-20 05:29:21',
+  date: '2026年12月21日',
+  update_time: '2026-12-21 06:00:58',
   banner: [
       {
             "id": "ai-001",
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-175cbd",
+            "id": "b2b-14afbe",
             "tag": "B2B营销",
-            "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-            "content": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+            "title": "'Dunesday' helps smash US box office record with $465m weekend",
+            "content": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-12f306",
+            "id": "b2b-cb0225",
             "tag": "B2B营销",
-            "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-            "content": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+            "title": "We're optimistic about the new Spanish government",
+            "content": "Some think the new administration will be good for the economy, but others say it is too right wing.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-a5d4f7",
+            "id": "b2b-a4d45d",
             "tag": "B2B营销",
-            "title": "Why some cyclists run red lights - and what could stop them",
-            "content": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+            "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+            "content": "From keeping labels intact to avoiding online scammers, experts share their tips.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9e86/live/80c0f6b0-fa0b-11f1-83aa-1be806eb3ef7.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b008/live/c9581a80-f96a-11f1-bfa6-13e94cc62d08.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-551643",
+            "id": "b2b-6fb972",
             "tag": "B2B营销",
-            "title": "We have never seen this many cyber-attacks. This is why they're happening",
-            "content": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+            "title": "I asked an AI bot to make my phone calls. Here's what happened",
+            "content": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-6d5b86",
+            "id": "wor-3fefd8",
             "tag": "国际要闻",
-            "title": "Police officers injured as Israel anti-government protests turn violent",
-            "content": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+            "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+            "content": "Services across the bridge have been suspended as officials inspect the structure for damage.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
             "category": "world"
       },
       {
-            "id": "wor-b252f7",
+            "id": "wor-8ccf84",
             "tag": "国际要闻",
-            "title": "Serbia seeks international help to investigate factory explosion",
-            "content": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+            "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+            "content": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
             "category": "world"
       },
       {
-            "id": "wor-910603",
+            "id": "wor-04708b",
             "tag": "国际要闻",
-            "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-            "content": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+            "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+            "content": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b1f3/live/ac8596b0-fb1f-11f1-bded-df1e127ae3b6.jpg",
             "category": "world"
       }
 ],
