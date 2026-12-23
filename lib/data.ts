@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-22 06:55:13
+// Auto-generated news data at 2026-12-23 06:23:31
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月22日',
-  update_time: '2026-12-22 06:55:13',
+  date: '2026年12月23日',
+  update_time: '2026-12-23 06:23:31',
   banner: [
       {
             "id": "ai-001",
@@ -100,36 +100,36 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-acadd8",
+            "id": "ai-0b9cfc",
             "tag": "AI人工智能",
-            "title": "US passes bill to ban prediction market bets on death and war",
-            "content": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+            "title": "Why TV prices are beating inflation",
+            "content": "When most things are getting more expensive, televisions have become better value. Why is that?",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-762e52",
+            "id": "ai-dbd652",
             "tag": "AI人工智能",
-            "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-            "content": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+            "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+            "content": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-eac7bf",
+            "id": "ai-87e9ac",
             "tag": "AI人工智能",
-            "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-            "content": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+            "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+            "content": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
             "category": "ai"
       }
 ],
@@ -216,10 +216,32 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-12cc20",
+            "id": "b2b-1ae2c0",
             "tag": "B2B营销",
-            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-            "content": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+            "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+            "content": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+            "category": "b2b"
+      },
+      {
+            "id": "b2b-38e788",
+            "tag": "B2B营销",
+            "title": "Festive 1p supermarket veg sale causes farmer fury",
+            "content": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
+            "category": "b2b"
+      },
+      {
+            "id": "b2b-4f14f9",
+            "tag": "B2B营销",
+            "title": "China and EU criticise US move to restrict AI chip exports",
+            "content": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
             "source": "BBC News",
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
@@ -227,36 +249,14 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-09ea3b",
+            "id": "b2b-7b4944",
             "tag": "B2B营销",
-            "title": "US passes bill to ban prediction market bets on death and war",
-            "content": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+            "title": "UK government borrows less than expected in November",
+            "content": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-5426e3",
-            "tag": "B2B营销",
-            "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-            "content": "Many relationships start at work, despite there being a host of emotional and professional risks.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-5a0bfc",
-            "tag": "B2B营销",
-            "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-            "content": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d2b0/live/6449cfb0-fa07-11f1-9bd3-41cc38a77406.png",
+            "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-486bbd",
+            "id": "wor-e73154",
             "tag": "国际要闻",
-            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-            "content": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+            "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+            "content": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
             "category": "world"
       },
       {
-            "id": "wor-4977d6",
+            "id": "wor-bc0709",
             "tag": "国际要闻",
-            "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-            "content": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+            "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+            "content": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4074/live/3ad08990-fe75-11f1-b47d-9fa1cadb0892.jpg",
             "category": "world"
       },
       {
-            "id": "wor-c45a88",
+            "id": "wor-e8ade1",
             "tag": "国际要闻",
-            "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-            "content": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+            "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+            "content": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
             "category": "world"
       }
 ],
