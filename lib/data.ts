@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-23 06:23:31
+// Auto-generated news data at 2026-12-24 06:32:33
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月23日',
-  update_time: '2026-12-23 06:23:31',
+  date: '2026年12月24日',
+  update_time: '2026-12-24 06:32:33',
   banner: [
       {
             "id": "ai-001",
@@ -100,36 +100,36 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-0b9cfc",
+            "id": "ai-df7823",
             "tag": "AI人工智能",
-            "title": "Why TV prices are beating inflation",
-            "content": "When most things are getting more expensive, televisions have become better value. Why is that?",
+            "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+            "content": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-dbd652",
+            "id": "ai-770c9a",
             "tag": "AI人工智能",
-            "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-            "content": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+            "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+            "content": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-87e9ac",
+            "id": "ai-0f0347",
             "tag": "AI人工智能",
-            "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-            "content": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+            "title": "Why new US chip controls will be all but impossible to enforce",
+            "content": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
             "category": "ai"
       }
 ],
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-1ae2c0",
+            "id": "b2b-c46494",
             "tag": "B2B营销",
-            "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-            "content": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+            "title": "US and China agree to extend trade truce by six months",
+            "content": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-38e788",
+            "id": "b2b-138cc9",
             "tag": "B2B营销",
-            "title": "Festive 1p supermarket veg sale causes farmer fury",
-            "content": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+            "title": "Pet owners given more information on vet costs as reforms kick in",
+            "content": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-4f14f9",
+            "id": "b2b-225a1f",
             "tag": "B2B营销",
-            "title": "China and EU criticise US move to restrict AI chip exports",
-            "content": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+            "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+            "content": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-7b4944",
+            "id": "b2b-5007ec",
             "tag": "B2B营销",
-            "title": "UK government borrows less than expected in November",
-            "content": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+            "title": "Why new US chip controls will be all but impossible to enforce",
+            "content": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
+            "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-e73154",
+            "id": "wor-dfb5e2",
             "tag": "国际要闻",
-            "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-            "content": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+            "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+            "content": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
             "category": "world"
       },
       {
-            "id": "wor-bc0709",
+            "id": "wor-9332df",
             "tag": "国际要闻",
-            "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-            "content": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+            "title": "US and China agree to extend trade truce by six months",
+            "content": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4074/live/3ad08990-fe75-11f1-b47d-9fa1cadb0892.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
             "category": "world"
       },
       {
-            "id": "wor-e8ade1",
+            "id": "wor-888fc3",
             "tag": "国际要闻",
-            "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-            "content": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+            "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+            "content": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
             "category": "world"
       }
 ],
