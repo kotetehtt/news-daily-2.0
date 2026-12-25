@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-24 06:32:33
+// Auto-generated news data at 2026-12-25 06:43:11
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月24日',
-  update_time: '2026-12-24 06:32:33',
+  date: '2026年12月25日',
+  update_time: '2026-12-25 06:43:11',
   banner: [
       {
             "id": "ai-001",
@@ -100,14 +100,25 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-df7823",
+            "id": "ai-3a86fb",
             "tag": "AI人工智能",
-            "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+            "title": "Sale of Meta smart glasses banned in Netherlands",
+            "content": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+            "category": "ai"
+      },
+      {
+            "id": "ai-dbc117",
+            "tag": "AI人工智能",
+            "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
             "content": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
             "source": "BBC News",
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
             "category": "ai"
       },
       {
@@ -119,17 +130,6 @@ const newsData: NewsData = {
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
-            "category": "ai"
-      },
-      {
-            "id": "ai-0f0347",
-            "tag": "AI人工智能",
-            "title": "Why new US chip controls will be all but impossible to enforce",
-            "content": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
             "category": "ai"
       }
 ],
@@ -216,6 +216,28 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
+            "id": "b2b-06bfbc",
+            "tag": "B2B营销",
+            "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+            "content": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+            "category": "b2b"
+      },
+      {
+            "id": "b2b-891057",
+            "tag": "B2B营销",
+            "title": "Sale of Meta smart glasses banned in Netherlands",
+            "content": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+            "category": "b2b"
+      },
+      {
             "id": "b2b-c46494",
             "tag": "B2B营销",
             "title": "US and China agree to extend trade truce by six months",
@@ -227,36 +249,14 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-138cc9",
+            "id": "b2b-92892f",
             "tag": "B2B营销",
-            "title": "Pet owners given more information on vet costs as reforms kick in",
-            "content": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+            "title": "Demand for cash jumps in Canada after cyber-attack warning",
+            "content": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-225a1f",
-            "tag": "B2B营销",
-            "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-            "content": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-5007ec",
-            "tag": "B2B营销",
-            "title": "Why new US chip controls will be all but impossible to enforce",
-            "content": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-dfb5e2",
+            "id": "wor-d2714e",
             "tag": "国际要闻",
-            "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-            "content": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+            "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+            "content": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
             "category": "world"
       },
       {
-            "id": "wor-9332df",
+            "id": "wor-0d24bf",
             "tag": "国际要闻",
-            "title": "US and China agree to extend trade truce by six months",
-            "content": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+            "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+            "content": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
             "category": "world"
       },
       {
-            "id": "wor-888fc3",
+            "id": "wor-0aeb99",
             "tag": "国际要闻",
-            "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-            "content": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+            "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+            "content": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
             "category": "world"
       }
 ],
