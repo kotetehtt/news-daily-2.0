@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-25 06:43:11
+// Auto-generated news data at 2026-12-26 06:25:46
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月25日',
-  update_time: '2026-12-25 06:43:11',
+  date: '2026年12月26日',
+  update_time: '2026-12-26 06:25:46',
   banner: [
       {
             "id": "ai-001",
@@ -100,6 +100,28 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
+            "id": "ai-5a55eb",
+            "tag": "AI人工智能",
+            "title": "German voice actors who fear being dubbed out of existence by AI",
+            "content": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+            "category": "ai"
+      },
+      {
+            "id": "ai-752353",
+            "tag": "AI人工智能",
+            "title": "China warns of global economic chaos over US chip law",
+            "content": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+            "category": "ai"
+      },
+      {
             "id": "ai-3a86fb",
             "tag": "AI人工智能",
             "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -108,28 +130,6 @@ const newsData: NewsData = {
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-            "category": "ai"
-      },
-      {
-            "id": "ai-dbc117",
-            "tag": "AI人工智能",
-            "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-            "content": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
-            "category": "ai"
-      },
-      {
-            "id": "ai-770c9a",
-            "tag": "AI人工智能",
-            "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-            "content": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
             "category": "ai"
       }
 ],
@@ -216,6 +216,17 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
+            "id": "b2b-a73147",
+            "tag": "B2B营销",
+            "title": "China warns of global economic chaos over US chip law",
+            "content": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+            "category": "b2b"
+      },
+      {
             "id": "b2b-06bfbc",
             "tag": "B2B营销",
             "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
@@ -246,17 +257,6 @@ const newsData: NewsData = {
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-92892f",
-            "tag": "B2B营销",
-            "title": "Demand for cash jumps in Canada after cyber-attack warning",
-            "content": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-d2714e",
+            "id": "wor-562f40",
             "tag": "国际要闻",
-            "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-            "content": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+            "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+            "content": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
             "category": "world"
       },
       {
-            "id": "wor-0d24bf",
+            "id": "wor-97280e",
             "tag": "国际要闻",
-            "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-            "content": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+            "title": "China warns of global economic chaos over US chip law",
+            "content": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
             "category": "world"
       },
       {
-            "id": "wor-0aeb99",
+            "id": "wor-e71a82",
             "tag": "国际要闻",
-            "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-            "content": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+            "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+            "content": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
             "category": "world"
       }
 ],
