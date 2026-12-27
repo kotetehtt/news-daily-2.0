@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-26 06:25:46
+// Auto-generated news data at 2026-12-27 06:16:45
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月26日',
-  update_time: '2026-12-26 06:25:46',
+  date: '2026年12月27日',
+  update_time: '2026-12-27 06:16:45',
   banner: [
       {
             "id": "ai-001",
@@ -216,6 +216,28 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
+            "id": "b2b-f0ab32",
+            "tag": "B2B营销",
+            "title": "Boxing Day sales footfall down 11% year on year",
+            "content": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
+            "category": "b2b"
+      },
+      {
+            "id": "b2b-a4d45d",
+            "tag": "B2B营销",
+            "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+            "content": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
+            "category": "b2b"
+      },
+      {
             "id": "b2b-a73147",
             "tag": "B2B营销",
             "title": "China warns of global economic chaos over US chip law",
@@ -235,28 +257,6 @@ const newsData: NewsData = {
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-891057",
-            "tag": "B2B营销",
-            "title": "Sale of Meta smart glasses banned in Netherlands",
-            "content": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-c46494",
-            "tag": "B2B营销",
-            "title": "US and China agree to extend trade truce by six months",
-            "content": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-562f40",
+            "id": "wor-fb5697",
             "tag": "国际要闻",
-            "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-            "content": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+            "title": "Hezbollah's top military commander killed in Israeli air strike",
+            "content": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+            "category": "world"
+      },
+      {
+            "id": "wor-d4fdf1",
+            "tag": "国际要闻",
+            "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+            "content": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+            "category": "world"
+      },
+      {
+            "id": "wor-19210f",
+            "tag": "国际要闻",
+            "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+            "content": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
             "source": "BBC News",
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
-            "category": "world"
-      },
-      {
-            "id": "wor-97280e",
-            "tag": "国际要闻",
-            "title": "China warns of global economic chaos over US chip law",
-            "content": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-            "category": "world"
-      },
-      {
-            "id": "wor-e71a82",
-            "tag": "国际要闻",
-            "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-            "content": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
             "category": "world"
       }
 ],
