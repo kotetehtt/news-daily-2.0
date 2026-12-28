@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-27 06:16:45
+// Auto-generated news data at 2026-12-28 07:11:17
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月27日',
-  update_time: '2026-12-27 06:16:45',
+  date: '2026年12月28日',
+  update_time: '2026-12-28 07:11:17',
   banner: [
       {
             "id": "ai-001",
@@ -100,6 +100,28 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
+            "id": "ai-730836",
+            "tag": "AI人工智能",
+            "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+            "content": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+            "category": "ai"
+      },
+      {
+            "id": "ai-a9b1f4",
+            "tag": "AI人工智能",
+            "title": "Indian courts have more than 50 million pending cases - can AI help?",
+            "content": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
+            "category": "ai"
+      },
+      {
             "id": "ai-5a55eb",
             "tag": "AI人工智能",
             "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -108,28 +130,6 @@ const newsData: NewsData = {
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
-            "category": "ai"
-      },
-      {
-            "id": "ai-752353",
-            "tag": "AI人工智能",
-            "title": "China warns of global economic chaos over US chip law",
-            "content": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-            "category": "ai"
-      },
-      {
-            "id": "ai-3a86fb",
-            "tag": "AI人工智能",
-            "title": "Sale of Meta smart glasses banned in Netherlands",
-            "content": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
             "category": "ai"
       }
 ],
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-f0ab32",
+            "id": "b2b-0690c4",
             "tag": "B2B营销",
-            "title": "Boxing Day sales footfall down 11% year on year",
-            "content": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+            "title": "You don't need a receipt - your rights to return Christmas presents",
+            "content": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-a4d45d",
+            "id": "b2b-8dba32",
             "tag": "B2B营销",
-            "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-            "content": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+            "content": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-a73147",
+            "id": "b2b-ca02b3",
             "tag": "B2B营销",
-            "title": "China warns of global economic chaos over US chip law",
-            "content": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+            "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+            "content": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-06bfbc",
+            "id": "b2b-4c9d07",
             "tag": "B2B营销",
-            "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-            "content": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+            "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+            "content": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-fb5697",
+            "id": "wor-13bf05",
             "tag": "国际要闻",
-            "title": "Hezbollah's top military commander killed in Israeli air strike",
-            "content": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+            "content": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
             "category": "world"
       },
       {
-            "id": "wor-d4fdf1",
+            "id": "wor-969440",
             "tag": "国际要闻",
-            "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-            "content": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+            "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+            "content": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
             "category": "world"
       },
       {
-            "id": "wor-19210f",
+            "id": "wor-4b5f65",
             "tag": "国际要闻",
-            "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-            "content": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+            "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+            "content": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
             "category": "world"
       }
 ],
