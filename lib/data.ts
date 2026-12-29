@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-28 07:11:17
+// Auto-generated news data at 2026-12-29 07:31:46
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月28日',
-  update_time: '2026-12-28 07:11:17',
+  date: '2026年12月29日',
+  update_time: '2026-12-29 07:31:46',
   banner: [
       {
             "id": "ai-001",
@@ -100,6 +100,17 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
+            "id": "ai-31b699",
+            "tag": "AI人工智能",
+            "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+            "content": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c733/live/7da8e1b0-0355-11f2-857b-116d6e26972c.jpg",
+            "category": "ai"
+      },
+      {
             "id": "ai-730836",
             "tag": "AI人工智能",
             "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -119,17 +130,6 @@ const newsData: NewsData = {
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
-            "category": "ai"
-      },
-      {
-            "id": "ai-5a55eb",
-            "tag": "AI人工智能",
-            "title": "German voice actors who fear being dubbed out of existence by AI",
-            "content": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
             "category": "ai"
       }
 ],
@@ -216,9 +216,9 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-0690c4",
+            "id": "b2b-a19eb7",
             "tag": "B2B营销",
-            "title": "You don't need a receipt - your rights to return Christmas presents",
+            "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
             "content": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
             "source": "BBC News",
             "time": "今日",
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-13bf05",
+            "id": "wor-f352e6",
             "tag": "国际要闻",
-            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-            "content": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+            "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+            "content": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
             "category": "world"
       },
       {
-            "id": "wor-969440",
+            "id": "wor-c45f5d",
             "tag": "国际要闻",
-            "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-            "content": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+            "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+            "content": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
             "category": "world"
       },
       {
-            "id": "wor-4b5f65",
+            "id": "wor-ebf767",
             "tag": "国际要闻",
-            "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-            "content": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+            "title": "Putin admits Russian cruise missile entered Finnish airspace",
+            "content": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
             "category": "world"
       }
 ],
