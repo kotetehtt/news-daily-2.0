@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-29 07:31:46
+// Auto-generated news data at 2026-12-30 06:58:25
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月29日',
-  update_time: '2026-12-29 07:31:46',
+  date: '2026年12月30日',
+  update_time: '2026-12-30 06:58:25',
   banner: [
       {
             "id": "ai-001",
@@ -100,6 +100,17 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
+            "id": "ai-a73ce1",
+            "tag": "AI人工智能",
+            "title": "Google says cutting-edge AI code stolen in Christmas hack",
+            "content": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+            "category": "ai"
+      },
+      {
             "id": "ai-31b699",
             "tag": "AI人工智能",
             "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
@@ -119,17 +130,6 @@ const newsData: NewsData = {
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-            "category": "ai"
-      },
-      {
-            "id": "ai-a9b1f4",
-            "tag": "AI人工智能",
-            "title": "Indian courts have more than 50 million pending cases - can AI help?",
-            "content": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
             "category": "ai"
       }
 ],
@@ -216,6 +216,39 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
+            "id": "b2b-d945b3",
+            "tag": "B2B营销",
+            "title": "Discount retailer Poundstretcher on brink of administration",
+            "content": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
+            "category": "b2b"
+      },
+      {
+            "id": "b2b-6ebb5e",
+            "tag": "B2B营销",
+            "title": "Google says cutting-edge AI code stolen in Christmas hack",
+            "content": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+            "category": "b2b"
+      },
+      {
+            "id": "b2b-347700",
+            "tag": "B2B营销",
+            "title": "India's biggest corporate feuds that went public in 2026",
+            "content": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg",
+            "category": "b2b"
+      },
+      {
             "id": "b2b-a19eb7",
             "tag": "B2B营销",
             "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
@@ -224,39 +257,6 @@ const newsData: NewsData = {
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-8dba32",
-            "tag": "B2B营销",
-            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-            "content": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-ca02b3",
-            "tag": "B2B营销",
-            "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-            "content": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-4c9d07",
-            "tag": "B2B营销",
-            "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-            "content": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-f352e6",
+            "id": "wor-19c974",
             "tag": "国际要闻",
-            "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-            "content": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+            "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+            "content": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
             "category": "world"
       },
       {
-            "id": "wor-c45f5d",
+            "id": "wor-6a0431",
             "tag": "国际要闻",
-            "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-            "content": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+            "title": "Cuba backlash puts distance between US and European allies",
+            "content": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
+            "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cb9c/live/febcdc40-03e9-11f2-857b-116d6e26972c.jpg",
             "category": "world"
       },
       {
-            "id": "wor-ebf767",
+            "id": "wor-f47fb6",
             "tag": "国际要闻",
-            "title": "Putin admits Russian cruise missile entered Finnish airspace",
-            "content": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+            "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+            "content": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
             "category": "world"
       }
 ],
