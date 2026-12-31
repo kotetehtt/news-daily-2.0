@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-30 06:58:25
+// Auto-generated news data at 2026-12-31 07:02:41
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月30日',
-  update_time: '2026-12-30 06:58:25',
+  date: '2026年12月31日',
+  update_time: '2026-12-31 07:02:41',
   banner: [
       {
             "id": "ai-001",
@@ -100,36 +100,36 @@ const newsData: NewsData = {
             "category": "ai"
       },
       {
-            "id": "ai-a73ce1",
+            "id": "ai-93c40a",
             "tag": "AI人工智能",
-            "title": "Google says cutting-edge AI code stolen in Christmas hack",
-            "content": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+            "title": "Trump signs legislation to ban Chinese cars from US market",
+            "content": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-31b699",
+            "id": "ai-286505",
             "tag": "AI人工智能",
-            "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-            "content": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+            "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+            "content": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c733/live/7da8e1b0-0355-11f2-857b-116d6e26972c.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
             "category": "ai"
       },
       {
-            "id": "ai-730836",
+            "id": "ai-598451",
             "tag": "AI人工智能",
-            "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-            "content": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+            "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+            "content": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
             "category": "ai"
       }
 ],
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-d945b3",
+            "id": "b2b-51856b",
             "tag": "B2B营销",
-            "title": "Discount retailer Poundstretcher on brink of administration",
-            "content": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+            "title": "Trump signs legislation to ban Chinese cars from US market",
+            "content": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-6ebb5e",
+            "id": "b2b-1bb197",
             "tag": "B2B营销",
-            "title": "Google says cutting-edge AI code stolen in Christmas hack",
-            "content": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+            "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+            "content": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-347700",
+            "id": "b2b-9744e2",
             "tag": "B2B营销",
-            "title": "India's biggest corporate feuds that went public in 2026",
-            "content": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+            "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+            "content": "Questions are being raised about Britain's energy security and the system's increasing cost.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-a19eb7",
+            "id": "b2b-0137ae",
             "tag": "B2B营销",
-            "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-            "content": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+            "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+            "content": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-19c974",
+            "id": "wor-7ce7a1",
             "tag": "国际要闻",
-            "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-            "content": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+            "title": "Trump signs legislation to ban Chinese cars from US market",
+            "content": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
             "category": "world"
       },
       {
-            "id": "wor-6a0431",
+            "id": "wor-630a13",
             "tag": "国际要闻",
-            "title": "Cuba backlash puts distance between US and European allies",
-            "content": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+            "title": "New year ceasefire between Russia and Ukraine appears to hold",
+            "content": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cb9c/live/febcdc40-03e9-11f2-857b-116d6e26972c.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
             "category": "world"
       },
       {
-            "id": "wor-f47fb6",
+            "id": "wor-554c76",
             "tag": "国际要闻",
-            "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-            "content": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+            "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+            "content": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
             "category": "world"
       }
 ],
