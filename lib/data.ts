@@ -1,4 +1,4 @@
-// Auto-generated news data at 2026-12-31 07:02:41
+// Auto-generated news data at 2027-01-01 07:26:27
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2026年12月31日',
-  update_time: '2026-12-31 07:02:41',
+  date: '2027年01月01日',
+  update_time: '2027-01-01 07:26:27',
   banner: [
       {
             "id": "ai-001",
@@ -216,47 +216,47 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
-            "id": "b2b-51856b",
+            "id": "b2b-f58a64",
             "tag": "B2B营销",
-            "title": "Trump signs legislation to ban Chinese cars from US market",
-            "content": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+            "content": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-1bb197",
+            "id": "b2b-d6c4b9",
             "tag": "B2B营销",
-            "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-            "content": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+            "title": "Why has the US banned Chinese cars?",
+            "content": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-9744e2",
+            "id": "b2b-74b7e8",
             "tag": "B2B营销",
-            "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-            "content": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+            "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+            "content": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cvj66889373do",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
             "category": "b2b"
       },
       {
-            "id": "b2b-0137ae",
+            "id": "b2b-3cbf82",
             "tag": "B2B营销",
-            "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-            "content": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+            "title": "Household energy bills forecast to fall in spring - but by just 1%",
+            "content": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-7ce7a1",
+            "id": "wor-689e2f",
             "tag": "国际要闻",
-            "title": "Trump signs legislation to ban Chinese cars from US market",
-            "content": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+            "title": "At least 60 dead after avalanche buries Kashmir village",
+            "content": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
             "category": "world"
       },
       {
-            "id": "wor-630a13",
+            "id": "wor-e7fcf0",
             "tag": "国际要闻",
-            "title": "New year ceasefire between Russia and Ukraine appears to hold",
-            "content": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+            "content": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
             "category": "world"
       },
       {
-            "id": "wor-554c76",
+            "id": "wor-ceeb3f",
             "tag": "国际要闻",
-            "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-            "content": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+            "title": "'The toughest year for Cubans' - BBC reports from Havana",
+            "content": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+            "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
             "category": "world"
       }
 ],
