@@ -1,4 +1,4 @@
-// Auto-generated news data at 2027-01-01 07:26:27
+// Auto-generated news data at 2027-01-02 06:55:12
 // DO NOT EDIT MANUALLY
 
 export interface NewsItem {
@@ -27,8 +27,8 @@ export interface NewsData {
 };
 
 const newsData: NewsData = {
-  date: '2027年01月01日',
-  update_time: '2027-01-01 07:26:27',
+  date: '2027年01月02日',
+  update_time: '2027-01-02 06:55:12',
   banner: [
       {
             "id": "ai-001",
@@ -216,6 +216,17 @@ const newsData: NewsData = {
             "category": "b2b"
       },
       {
+            "id": "b2b-eb461c",
+            "tag": "B2B营销",
+            "title": "Energy bills rise for millions as price cap jumps by 26%",
+            "content": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+            "source": "BBC News",
+            "time": "今日",
+            "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
+            "category": "b2b"
+      },
+      {
             "id": "b2b-f58a64",
             "tag": "B2B营销",
             "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -246,17 +257,6 @@ const newsData: NewsData = {
             "time": "今日",
             "link": "https://www.bbc.co.uk/news/articles/cvj66889373do",
             "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
-            "category": "b2b"
-      },
-      {
-            "id": "b2b-3cbf82",
-            "tag": "B2B营销",
-            "title": "Household energy bills forecast to fall in spring - but by just 1%",
-            "content": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-            "source": "BBC News",
-            "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg",
             "category": "b2b"
       }
 ],
@@ -295,36 +295,36 @@ const newsData: NewsData = {
             "category": "world"
       },
       {
-            "id": "wor-689e2f",
+            "id": "wor-e0e674",
             "tag": "国际要闻",
-            "title": "At least 60 dead after avalanche buries Kashmir village",
-            "content": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+            "title": "What we know about US and Israel's latest strikes on Iran",
+            "content": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cw0778394981o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg",
             "category": "world"
       },
       {
-            "id": "wor-e7fcf0",
+            "id": "wor-1d4e73",
             "tag": "国际要闻",
-            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-            "content": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+            "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+            "content": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+            "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
             "category": "world"
       },
       {
-            "id": "wor-ceeb3f",
+            "id": "wor-ca0d08",
             "tag": "国际要闻",
-            "title": "'The toughest year for Cubans' - BBC reports from Havana",
-            "content": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+            "title": "Inside Havana shipyard targeted by US strikes",
+            "content": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
             "source": "BBC News",
             "time": "今日",
-            "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
-            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+            "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
+            "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
             "category": "world"
       }
 ],
